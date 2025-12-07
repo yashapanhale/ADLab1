@@ -1,0 +1,52 @@
+.fea-title{
+    text-align: center;
+}
+
+.icon-square {
+    width: 3rem;
+    height: 3rem;
+    border-radius: .75rem;
+}
+
+.bi{
+    height: 2rem;
+    width: 2rem;
+}
+
+#Header {
+    width: 100%;
+    padding: 60px 5%;
+    background-color: rgb(18, 197, 197);
+    color: white;
+}
+
+#Header .header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#Header h1 {
+    font-size: 1.8rem !important;
+}
+
+#Header h2 {
+    font-size: 1.2rem !important;
+}
+
+#Footer{
+    background-color: rgb(18, 197, 197);
+    color: white;
+}
+
+h1{
+    color: white;
+}
+
+.freckle-face-regular {
+    font-family: "Freckle Face", serif;
+    font-weight: 400;
+    font-style: normal;
+  }
